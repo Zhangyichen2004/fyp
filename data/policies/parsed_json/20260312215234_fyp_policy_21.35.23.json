@@ -1,0 +1,291 @@
+{
+  "policy_id": "20260312215234_fyp_policy_21.35.23",
+  "original_file_name": "fyp policy 21.35.23.docx",
+  "stored_file_name": "20260312215234_fyp_policy_21.35.23.docx",
+  "uploaded_at": "2026-03-12T21:53:21.931373+00:00",
+  "policy_json": {
+    "policy_name": "Travel and Expense (T&E) Reimbursement Policy",
+    "policy_version": "1.0",
+    "company_name": "Albion Trading Ltd.",
+    "currency": "GBP",
+    "hard_rules": {
+      "receipt_required": true,
+      "statement_required_categories": [
+        "mobile communication"
+      ],
+      "submission_deadline_days": 90.0,
+      "cross_year_deadline": "before the end of that financial year",
+      "approval_required_categories": [
+        "business hospitality",
+        "gifts",
+        "business travel (weekend/public holiday)",
+        "team meals (exceeding limit)",
+        "overtime transportation",
+        "overtime meals"
+      ],
+      "max_auto_approval_amount": null,
+      "meal_limit_domestic_per_day": 35.0,
+      "meal_limit_international_per_day": 50.0,
+      "hotel_limit_domestic_per_day": {
+        "GBP": 180
+      },
+      "hotel_limit_international_per_day": 220,
+      "flight_economy_only": true,
+      "advance_booking_days": 4.0,
+      "train_required_under_hours": 5.0,
+      "train_seat_class": "standard",
+      "taxi_requires_trip_record": true,
+      "taxi_luxury_forbidden": true,
+      "non_reimbursable_items": [
+        "excess baggage fees",
+        "airline seat upgrades",
+        "optional travel insurance",
+        "minibar purchases",
+        "personal laundry services"
+      ]
+    },
+    "soft_rules": [
+      {
+        "rule_type": "General Conduct",
+        "description": "Employees must ensure that all expenses submitted for reimbursement are directly related to legitimate business activities and are reasonable in amount.",
+        "original_text": "Employees must ensure that all expenses submitted for reimbursement are directly related to legitimate business activities and are reasonable in amount."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "All expense claims must be supported by appropriate documentation and must comply with this policy.",
+        "original_text": "All expense claims must be supported by appropriate documentation and must comply with this policy."
+      },
+      {
+        "rule_type": "Submission Process",
+        "description": "Expense claims must be submitted through the company expense management system within the required submission period.",
+        "original_text": "Expense claims must be submitted through the company expense management system within the required submission period."
+      },
+      {
+        "rule_type": "Approval",
+        "description": "Each expense claim must be approved by the employee\u2019s direct line manager before reimbursement can be processed.",
+        "original_text": "Each expense claim must be approved by the employee\u2019s direct line manager before reimbursement can be processed."
+      },
+      {
+        "rule_type": "Approval",
+        "description": "Where an expense relates to another department's cost centre, approval must also be obtained from the manager responsible for that cost centre.",
+        "original_text": "Where an expense relates to another department's cost centre, approval must also be obtained from the manager responsible for that cost centre."
+      },
+      {
+        "rule_type": "Approval",
+        "description": "If a manager participates in the same business activity as the employee submitting the claim, approval must be obtained from the next level of management in order to maintain independence in the approval process.",
+        "original_text": "If a manager participates in the same business activity as the employee submitting the claim, approval must be obtained from the next level of management in order to maintain independence in the approval process."
+      },
+      {
+        "rule_type": "Compliance",
+        "description": "Submission of fraudulent or misleading expense claims may result in disciplinary action in accordance with company procedures.",
+        "original_text": "Submission of fraudulent or misleading expense claims may result in disciplinary action in accordance with company procedures."
+      },
+      {
+        "rule_type": "Manager Responsibility",
+        "description": "Managers are responsible for reviewing expense claims submitted by employees within their teams to ensure that the claims comply with company policy and represent legitimate business expenses.",
+        "original_text": "Managers are responsible for reviewing expense claims submitted by employees within their teams to ensure that the claims comply with company policy and represent legitimate business expenses."
+      },
+      {
+        "rule_type": "Manager Responsibility",
+        "description": "Managers must verify that expenses are reasonable, properly documented, and necessary for business purposes.",
+        "original_text": "Managers must verify that expenses are reasonable, properly documented, and necessary for business purposes."
+      },
+      {
+        "rule_type": "Manager Responsibility",
+        "description": "Managers should ensure that their teams exercise appropriate cost control and use company funds responsibly.",
+        "original_text": "Managers should ensure that their teams exercise appropriate cost control and use company funds responsibly."
+      },
+      {
+        "rule_type": "Finance Responsibility",
+        "description": "The Finance Department is responsible for reviewing expense claims for compliance with this policy and processing reimbursement payments.",
+        "original_text": "The Finance Department is responsible for reviewing expense claims for compliance with this policy and processing reimbursement payments."
+      },
+      {
+        "rule_type": "Finance Responsibility",
+        "description": "The Finance Department may request additional documentation where necessary and may reject claims that do not comply with company policies or financial regulations.",
+        "original_text": "The Finance Department may request additional documentation where necessary and may reject claims that do not comply with company policies or financial regulations."
+      },
+      {
+        "rule_type": "Finance Responsibility",
+        "description": "The Finance Department is also responsible for providing clarification and interpretation of this policy where required.",
+        "original_text": "The Finance Department is also responsible for providing clarification and interpretation of this policy where required."
+      },
+      {
+        "rule_type": "Procurement",
+        "description": "Employees should follow the company\u2019s procurement process when purchasing goods or services such as office supplies or printing services.",
+        "original_text": "Employees should follow the company\u2019s procurement process when purchasing goods or services such as office supplies or printing services."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "The description shown on the invoice must match the nature of the expense being claimed.",
+        "original_text": "The description shown on the invoice must match the nature of the expense being claimed."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "Invoices that do not contain sufficient information may be rejected by the Finance Department.",
+        "original_text": "Invoices that do not contain sufficient information may be rejected by the Finance Department."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "Receipts must be genuine and compliant with applicable tax regulations. Fraudulent or altered receipts will not be accepted.",
+        "original_text": "Receipts must be genuine and compliant with applicable tax regulations. Fraudulent or altered receipts will not be accepted."
+      },
+      {
+        "rule_type": "Submission Frequency",
+        "description": "Employees should submit expense claims on a monthly basis where possible.",
+        "original_text": "Employees should submit expense claims on a monthly basis where possible."
+      },
+      {
+        "rule_type": "Submission Deadline",
+        "description": "Expense claims submitted after the closing period of the financial year may not be accepted.",
+        "original_text": "Expense claims submitted after the closing period of the financial year may not be accepted."
+      },
+      {
+        "rule_type": "Reimbursement Method",
+        "description": "Approved expense claims will be reimbursed through bank transfer to the employee\u2019s registered payroll bank account.",
+        "original_text": "Approved expense claims will be reimbursed through bank transfer to the employee\u2019s registered payroll bank account."
+      },
+      {
+        "rule_type": "Reimbursement Process",
+        "description": "Employees will receive a confirmation notification once reimbursement has been processed.",
+        "original_text": "Employees will receive a confirmation notification once reimbursement has been processed."
+      },
+      {
+        "rule_type": "Booking Channel",
+        "description": "Employees must book business travel through the company\u2019s approved travel booking platform.",
+        "original_text": "Employees must book business travel through the company\u2019s approved travel booking platform."
+      },
+      {
+        "rule_type": "Travel Class",
+        "description": "Air travel must be booked in economy class unless special approval is granted by senior management.",
+        "original_text": "Air travel must be booked in economy class unless special approval is granted by senior management."
+      },
+      {
+        "rule_type": "Cost Control",
+        "description": "Employees are expected to book flights in advance whenever possible in order to obtain the most cost-effective fares.",
+        "original_text": "Employees are expected to book flights in advance whenever possible in order to obtain the most cost-effective fares."
+      },
+      {
+        "rule_type": "Booking Deadline",
+        "description": "Flights should normally be booked at least four days prior to departure unless urgent business requirements justify later booking.",
+        "original_text": "Flights should normally be booked at least four days prior to departure unless urgent business requirements justify later booking."
+      },
+      {
+        "rule_type": "Cost Control",
+        "description": "Employees should select reasonably priced hotels when travelling for business.",
+        "original_text": "Employees should select reasonably priced hotels when travelling for business."
+      },
+      {
+        "rule_type": "Approval",
+        "description": "Higher accommodation costs may be reimbursed only where there is a clear business justification and approval from the relevant manager.",
+        "original_text": "Higher accommodation costs may be reimbursed only where there is a clear business justification and approval from the relevant manager."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Employees may claim reimbursement for meals incurred during approved business travel.",
+        "original_text": "Employees may claim reimbursement for meals incurred during approved business travel."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Where meals are provided as part of a conference or meeting, additional meal reimbursement should not be claimed.",
+        "original_text": "Where meals are provided as part of a conference or meeting, additional meal reimbursement should not be claimed."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Employees may claim reimbursement for reasonable local transportation costs incurred during business activities.",
+        "original_text": "Employees may claim reimbursement for reasonable local transportation costs incurred during business activities."
+      },
+      {
+        "rule_type": "Permitted Expenses",
+        "description": "This includes public transport such as buses, underground trains, and rail services.",
+        "original_text": "This includes public transport such as buses, underground trains, and rail services."
+      },
+      {
+        "rule_type": "Permitted Expenses",
+        "description": "Taxi fares may be reimbursed where public transport is impractical or unavailable.",
+        "original_text": "Taxi fares may be reimbursed where public transport is impractical or unavailable."
+      },
+      {
+        "rule_type": "Permitted Expenses",
+        "description": "Ride-hailing services may be used provided that standard vehicle categories are selected.",
+        "original_text": "Ride-hailing services may be used provided that standard vehicle categories are selected."
+      },
+      {
+        "rule_type": "Travel Mode Preference",
+        "description": "Where travel within the United Kingdom can reasonably be completed by train within five hours, employees should choose rail travel rather than flights.",
+        "original_text": "Where travel within the United Kingdom can reasonably be completed by train within five hours, employees should choose rail travel rather than flights."
+      },
+      {
+        "rule_type": "Travel Class",
+        "description": "Rail travel should normally be booked in standard class unless there is a specific business justification for an alternative class.",
+        "original_text": "Rail travel should normally be booked in standard class unless there is a specific business justification for an alternative class."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Client hospitality expenses must be directly related to legitimate business activities and should be reasonable in value.",
+        "original_text": "Client hospitality expenses must be directly related to legitimate business activities and should be reasonable in value."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "Details of attendees, organisations represented, and the purpose of the meeting must be included when submitting the claim.",
+        "original_text": "Details of attendees, organisations represented, and the purpose of the meeting must be included when submitting the claim."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Occasional team meals may be reimbursed where they relate to internal business activities.",
+        "original_text": "Occasional team meals may be reimbursed where they relate to internal business activities."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Employees may claim reimbursement for business-related mobile communication expenses.",
+        "original_text": "Employees may claim reimbursement for business-related mobile communication expenses."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Employees who are required to work extended hours may claim reimbursement for transportation and meals under certain conditions.",
+        "original_text": "Employees who are required to work extended hours may claim reimbursement for transportation and meals under certain conditions."
+      },
+      {
+        "rule_type": "Eligibility",
+        "description": "Employees who work beyond 8:00 p.m. due to business requirements may claim reasonable transportation costs for returning home.",
+        "original_text": "Employees who work beyond 8:00 p.m. due to business requirements may claim reasonable transportation costs for returning home."
+      },
+      {
+        "rule_type": "Corporate Card",
+        "description": "Employees who frequently travel for business may be issued with a company corporate credit card.",
+        "original_text": "Employees who frequently travel for business may be issued with a company corporate credit card."
+      },
+      {
+        "rule_type": "Corporate Card Usage",
+        "description": "Corporate cards should be used strictly for business expenses and must not be used for personal purchases.",
+        "original_text": "Corporate cards should be used strictly for business expenses and must not be used for personal purchases."
+      },
+      {
+        "rule_type": "Corporate Card Usage",
+        "description": "Employees remain responsible for ensuring that all expenses charged to corporate cards comply with company policy.",
+        "original_text": "Employees remain responsible for ensuring that all expenses charged to corporate cards comply with company policy."
+      },
+      {
+        "rule_type": "Currency Exchange",
+        "description": "For overseas travel, expenses incurred in foreign currencies will be reimbursed in GBP based on the exchange rate recorded in the company expense management system at the time of reimbursement.",
+        "original_text": "For overseas travel, expenses incurred in foreign currencies will be reimbursed in GBP based on the exchange rate recorded in the company expense management system at the time of reimbursement."
+      },
+      {
+        "rule_type": "Documentation",
+        "description": "Employees should retain supporting documentation for all foreign currency transactions.",
+        "original_text": "Employees should retain supporting documentation for all foreign currency transactions."
+      },
+      {
+        "rule_type": "Approval",
+        "description": "Expenses not explicitly covered under this policy must be approved in advance by the Finance Department or relevant senior management.",
+        "original_text": "Expenses not explicitly covered under this policy must be approved in advance by the Finance Department or relevant senior management."
+      },
+      {
+        "rule_type": "Compliance",
+        "description": "The company reserves the right to reject any reimbursement claim that does not comply with this policy.",
+        "original_text": "The company reserves the right to reject any reimbursement claim that does not comply with this policy."
+      }
+    ],
+    "raw_policy_text": "Albion Trading Ltd.\nTravel and Expense (T&E) Reimbursement Policy 2025\nVersion: 1.0\nEffective Date: 1 January 2025\nApplies To: All employees of Albion Trading Ltd.\n1. Policy Objective\nThis Travel and Expense (T&E) Policy establishes the principles and procedures for reimbursing business-related expenses incurred by employees of Albion Trading Ltd.\nThe objective of this policy is to ensure that expense reimbursement is conducted in a transparent, compliant, and cost-effective manner while supporting legitimate business activities.\n2. Scope\nThis policy applies to all employees of Albion Trading Ltd. who incur expenses while performing authorised business activities.\nExpenses covered under this policy include business travel, accommodation, transportation, meals during business travel, client hospitality, and other approved work-related costs.\n3. Responsibilities\n3.1 Employee Responsibilities\nEmployees must ensure that all expenses submitted for reimbursement are directly related to legitimate business activities and are reasonable in amount.\nAll expense claims must be supported by appropriate documentation and must comply with this policy.\nExpense claims must be submitted through the company expense management system within the required submission period.\nEach expense claim must be approved by the employee\u2019s direct line manager before reimbursement can be processed.\nWhere an expense relates to another department's cost centre, approval must also be obtained from the manager responsible for that cost centre.\nIf a manager participates in the same business activity as the employee submitting the claim, approval must be obtained from the next level of management in order to maintain independence in the approval process.\nSubmission of fraudulent or misleading expense claims may result in disciplinary action in accordance with company procedures.\n3.2 Manager Responsibilities\nManagers are responsible for reviewing expense claims submitted by employees within their teams to ensure that the claims comply with company policy and represent legitimate business expenses.\nManagers must verify that expenses are reasonable, properly documented, and necessary for business purposes.\nManagers should ensure that their teams exercise appropriate cost control and use company funds responsibly.\n3.3 Finance Department Responsibilities\nThe Finance Department is responsible for reviewing expense claims for compliance with this policy and processing reimbursement payments.\nThe Finance Department may request additional documentation where necessary and may reject claims that do not comply with company policies or financial regulations.\nThe Finance Department is also responsible for providing clarification and interpretation of this policy where required.\n4. General Rules\n4.1 Pre-Approval Requirements\nCertain expenses require prior approval before they are incurred.\nBusiness hospitality and gift expenses must be approved in advance by the relevant department manager.\nBusiness travel that involves travel during weekends or public holidays must also receive prior approval from the department director.\nEmployees should follow the company\u2019s procurement process when purchasing goods or services such as office supplies or printing services.\n4.2 Invoices and Receipts\nAll expense reimbursement claims must be supported by valid invoices or receipts.\nThe description shown on the invoice must match the nature of the expense being claimed.\nFor hotel, dining, and retail expenses, employees must provide both the invoice and the detailed transaction receipt.\nThe receipt should include the merchant name, transaction date, transaction details, and total amount paid.\nInvoices that do not contain sufficient information may be rejected by the Finance Department.\nReceipts must be genuine and compliant with applicable tax regulations. Fraudulent or altered receipts will not be accepted.\n4.3 Reimbursement Submission Deadline\nEmployees should submit expense claims on a monthly basis where possible.\nExpense claims must be submitted no later than ninety days after the date the expense was incurred.\nClaims for expenses incurred within a financial year must be submitted before the end of that financial year.\nExpense claims submitted after the closing period of the financial year may not be accepted.\n4.4 Reimbursement Payment\nApproved expense claims will be reimbursed through bank transfer to the employee\u2019s registered payroll bank account.\nEmployees will receive a confirmation notification once reimbursement has been processed.\n5. Business Travel Expenses\n5.1 Air Travel\nEmployees must book business travel through the company\u2019s approved travel booking platform.\nAir travel must be booked in economy class unless special approval is granted by senior management.\nEmployees are expected to book flights in advance whenever possible in order to obtain the most cost-effective fares.\nFlights should normally be booked at least four days prior to departure unless urgent business requirements justify later booking.\n5.2 Accommodation\nEmployees should select reasonably priced hotels when travelling for business.\nAccommodation expenses should normally not exceed GBP 180 per night within the United Kingdom.\nFor international travel, accommodation expenses should normally not exceed GBP 220 per night.\nHigher accommodation costs may be reimbursed only where there is a clear business justification and approval from the relevant manager.\n5.3 Meals During Business Travel\nEmployees may claim reimbursement for meals incurred during approved business travel.\nMeal reimbursement should normally not exceed GBP 35 per person per day within the United Kingdom.\nFor international travel, meal reimbursement should normally not exceed GBP 50 per person per day.\nWhere meals are provided as part of a conference or meeting, additional meal reimbursement should not be claimed.\n5.4 Local Transportation\nEmployees may claim reimbursement for reasonable local transportation costs incurred during business activities.\nThis includes public transport such as buses, underground trains, and rail services.\nTaxi fares may be reimbursed where public transport is impractical or unavailable.\nRide-hailing services may be used provided that standard vehicle categories are selected.\nEmployees must include the journey purpose and location details when submitting taxi or ride-hailing claims.\n5.5 Rail Travel\nWhere travel within the United Kingdom can reasonably be completed by train within five hours, employees should choose rail travel rather than flights.\nRail travel should normally be booked in standard class unless there is a specific business justification for an alternative class.\n5.6 Non-Reimbursable Travel Expenses\nCertain travel-related costs are not reimbursable under this policy.\nThese include excess baggage fees, airline seat upgrades, optional travel insurance, minibar purchases, and personal laundry services during travel.\n6. Daily Operational Expenses\n6.1 Client Hospitality\nClient hospitality expenses must be directly related to legitimate business activities and should be reasonable in value.\nHospitality expenses should normally not exceed GBP 80 per person.\nDetails of attendees, organisations represented, and the purpose of the meeting must be included when submitting the claim.\n6.2 Team Meals\nOccasional team meals may be reimbursed where they relate to internal business activities.\nTeam meal expenses should normally not exceed GBP 30 per person.\nHigher amounts require prior approval from the department manager.\n6.3 Mobile Communication Expenses\nEmployees may claim reimbursement for business-related mobile communication expenses.\nReimbursement will normally be limited to a maximum of eighty percent of the monthly phone bill and must not exceed GBP 40 per month.\nEmployees must provide the relevant mobile billing statement when submitting claims.\n6.4 Overtime Transportation and Meals\nEmployees who are required to work extended hours may claim reimbursement for transportation and meals under certain conditions.\nEmployees who work beyond 8:00 p.m. due to business requirements may claim reasonable transportation costs for returning home.\nMeal reimbursement for overtime work should normally not exceed GBP 15.\nPrior approval from the line manager is required for such claims.\n7. Corporate Payment Cards\nEmployees who frequently travel for business may be issued with a company corporate credit card.\nCorporate cards should be used strictly for business expenses and must not be used for personal purchases.\nEmployees remain responsible for ensuring that all expenses charged to corporate cards comply with company policy.\n8. Currency and Exchange Rates\nFor overseas travel, expenses incurred in foreign currencies will be reimbursed in GBP based on the exchange rate recorded in the company expense management system at the time of reimbursement.\nEmployees should retain supporting documentation for all foreign currency transactions.\n9. Other Expenses\nExpenses not explicitly covered under this policy must be approved in advance by the Finance Department or relevant senior management.\nThe company reserves the right to reject any reimbursement claim that does not comply with this policy."
+  }
+}

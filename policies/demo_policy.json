@@ -1,0 +1,17 @@
+{
+  "policy_name": "University Travel Reimbursement Demo Policy",
+  "version": "demo-v1",
+  "reimbursable_categories": [
+    "Transport",
+    "Lodging"
+  ],
+  "non_reimbursable_categories": [
+    "Meal",
+    "Entertainment",
+    "Alcohol"
+  ],
+  "notes": [
+    "This file is a placeholder for future policy configuration loading.",
+    "Real compliance rules can replace the hard-coded prototype logic later."
+  ]
+}
